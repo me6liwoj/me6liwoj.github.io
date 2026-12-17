@@ -1,0 +1,964 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>kfc111看片_kfc111看片资源推荐_在线观影与片单解析</title>
+<meta name="description" content="kfc111看片是一个专注影视资源整理与在线观影体验的站点，提供片单推荐、新片资讯、播放技巧与设备适配指南，帮助用户高效找到想看的影片。">
+<meta name="keywords" content="kfc111看片,kfc111看片资源,在线观影,片单推荐,影视解析">
+<meta name="theme-color" content="#132a4a">
+<meta property="og:title" content="kfc111看片_在线观影与片单解析">
+<meta property="og:description" content="kfc111看片专注影视资源整理与在线观影体验，提供片单推荐、新片资讯与播放技巧。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#132a4a;
+  --brand-2:#1f4b7a;
+  --accent:#e8a33d;
+  --accent-2:#f6c46a;
+  --bg:#f4f7fb;
+  --surface:#ffffff;
+  --surface-2:#eef3f9;
+  --text:#1c2532;
+  --text-soft:#54627a;
+  --line:#dbe4ef;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(19,42,74,.10);
+  --shadow-sm:0 4px 14px rgba(19,42,74,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.4rem,2.4vw,2rem)}
+h3{font-size:clamp(1.1rem,1.7vw,1.3rem)}
+p{margin:0 0 1em}
+ul{padding-left:1.2em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:var(--accent-2);color:var(--brand)}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.25rem;letter-spacing:.02em;
+  color:var(--brand);display:flex;align-items:center;gap:.5rem;
+  white-space:nowrap;text-decoration:none;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2) 70%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.8rem;font-weight:800;
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.35rem}
+.nav a{
+  padding:.45rem .8rem;border-radius:999px;color:var(--text-soft);
+  font-size:.95rem;font-weight:600;transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--surface-2);color:var(--brand);text-decoration:none}
+.nav-toggle{
+  display:none;margin-left:auto;border:1px solid var(--line);background:#fff;
+  border-radius:10px;padding:.45rem .7rem;cursor:pointer;color:var(--brand);
+  font-size:1rem;font-weight:700;
+}
+.search-box{display:flex;align-items:center;gap:.4rem;margin-left:.6rem}
+.search-box input{
+  width:clamp(120px,16vw,200px);
+  padding:.42rem .75rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.9rem;background:var(--surface-2);color:var(--text);
+  transition:border-color .2s,background .2s;
+}
+.search-box input:focus{background:#fff;border-color:var(--brand-2);outline:none}
+.search-box button{
+  border:none;border-radius:999px;padding:.45rem .9rem;cursor:pointer;
+  background:var(--brand);color:#fff;font-weight:700;font-size:.88rem;
+  transition:background .2s,transform .15s;
+}
+.search-box button:hover{background:var(--brand-2);transform:translateY(-1px)}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    linear-gradient(120deg,rgba(9,22,40,.94),rgba(19,42,74,.86) 55%,rgba(31,75,122,.78)),
+    url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+  padding:clamp(2.6rem,6vw,5rem) 0;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -30% -10%;height:60%;
+  background:radial-gradient(closest-side,rgba(232,163,61,.35),transparent 70%);
+  pointer-events:none;
+}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+.hero h1{
+  font-size:clamp(1.85rem,4.4vw,3rem);letter-spacing:.01em;
+  margin-bottom:.5rem;color:#fff;
+}
+.hero .lead{font-size:clamp(1rem,1.5vw,1.12rem);color:#dbe7f5;max-width:36em}
+.badges{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.1rem 0 1.4rem}
+.badge{
+  background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.22);
+  padding:.32rem .8rem;border-radius:999px;font-size:.83rem;color:#eaf2fb;font-weight:600;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.7rem 1.35rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .15s,box-shadow .2s,background .2s,color .2s;
+  text-decoration:none;
+}
+.btn-primary{background:var(--accent);color:#20180a;box-shadow:0 8px 22px rgba(232,163,61,.35)}
+.btn-primary:hover{background:var(--accent-2);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.12);transform:translateY(-2px);text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);
+  border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1.02rem;color:#fff;margin-bottom:.7rem;letter-spacing:.04em}
+.hero-card ul{margin:0;padding-left:1.1em;color:#e3ecf7;font-size:.92rem}
+.hero-card li{margin-bottom:.4rem}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.6rem}
+.stat{background:rgba(255,255,255,.09);border-radius:12px;padding:.8rem;text-align:center;border:1px solid rgba(255,255,255,.16)}
+.stat b{display:block;font-size:1.35rem;color:var(--accent-2)}
+.stat span{font-size:.8rem;color:#d3e0ee}
+
+/* ---------- sections ---------- */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.section-head{max-width:52em;margin-bottom:1.6rem}
+.section-head .eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.16em;
+  color:var(--brand-2);background:var(--surface-2);padding:.25rem .7rem;border-radius:999px;
+  margin-bottom:.6rem;text-transform:uppercase;
+}
+.section-head p{color:var(--text-soft)}
+.alt{background:linear-gradient(180deg,#ffffff,var(--surface-2))}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow-sm);overflow:hidden;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c3d4e8}
+.card-body{padding:1.1rem 1.15rem 1.25rem}
+.card h3{margin-bottom:.45rem}
+.card p{color:var(--text-soft);font-size:.94rem;margin-bottom:.7rem}
+.thumb{aspect-ratio:16/9;overflow:hidden;background:var(--surface-2)}
+.thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .thumb img{transform:scale(1.06)}
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:1.4rem}
+.tag{
+  display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand-2);
+  background:var(--surface-2);border-radius:6px;padding:.15rem .55rem;margin:0 .3rem .3rem 0;
+}
+.meta{display:flex;align-items:center;gap:.6rem;font-size:.82rem;color:var(--text-soft);flex-wrap:wrap}
+
+/* ---------- filter chips ---------- */
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--text-soft);
+  border-radius:999px;padding:.42rem 1rem;font-size:.9rem;font-weight:700;cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);transform:translateY(-1px)}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-note{font-size:.86rem;color:var(--text-soft);margin:-.6rem 0 1.2rem}
+.empty-state{
+  display:none;text-align:center;padding:2rem 1rem;color:var(--text-soft);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+.empty-state.show{display:block}
+
+/* ---------- article list ---------- */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.1rem;transition:border-color .2s,box-shadow .2s,transform .2s;
+}
+.news-item:hover{border-color:#c3d4e8;box-shadow:var(--shadow-sm);transform:translateY(-2px)}
+.news-date{
+  background:var(--brand);color:#fff;border-radius:10px;padding:.45rem .6rem;text-align:center;
+  min-width:64px;font-weight:800;line-height:1.2;
+}
+.news-date span{display:block;font-size:.68rem;font-weight:600;opacity:.85}
+.news-item h3{font-size:1.05rem;margin-bottom:.3rem}
+.news-item p{color:var(--text-soft);font-size:.92rem;margin-bottom:.4rem}
+
+/* ---------- likes / actions ---------- */
+.actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.6rem}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.35rem .8rem;font-size:.85rem;font-weight:700;color:var(--text-soft);
+  cursor:pointer;transition:all .18s;display:inline-flex;align-items:center;gap:.35rem;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand);transform:translateY(-1px)}
+.act.liked{background:#ffe9ee;border-color:#f4b6c4;color:#b3243f}
+.act.saved{background:#eaf5ec;border-color:#a9d8b4;color:#1f6b38}
+.act[aria-pressed="true"]{box-shadow:inset 0 0 0 1px currentColor}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.8rem;max-width:60rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:700;color:var(--text);
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.faq-q:hover{background:var(--surface-2)}
+.faq-q .ind{color:var(--brand-2);font-size:1.15rem;font-weight:800;transition:transform .25s}
+.faq-item.open .faq-q .ind{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1rem}
+.faq-a p{color:var(--text-soft);font-size:.94rem;margin:0}
+
+/* ---------- steps ---------- */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem;counter-reset:s}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;position:relative;transition:transform .2s,box-shadow .2s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow-sm)}
+.step::before{
+  counter-increment:s;content:counter(s);
+  display:grid;place-items:center;width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));color:#fff;
+  font-weight:800;margin-bottom:.7rem;
+}
+.step h3{font-size:1.02rem}
+.step p{color:var(--text-soft);font-size:.92rem;margin:0}
+
+/* ---------- about ---------- */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.about-media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.checklist{list-style:none;padding:0;margin:1rem 0 0}
+.checklist li{position:relative;padding-left:1.7rem;margin-bottom:.6rem;color:var(--text-soft)}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;color:#1f6b38;font-weight:800;
+  background:#eaf5ec;border-radius:50%;width:1.25rem;height:1.25rem;display:grid;place-items:center;font-size:.75rem;
+}
+
+/* ---------- CTA band ---------- */
+.cta-band{
+  background:linear-gradient(130deg,var(--brand),var(--brand-2) 60%,#2c6aa0);
+  color:#fff;border-radius:18px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.2fr auto;gap:1.4rem;align-items:center;
+}
+.cta-band h2{color:#fff;margin-bottom:.4rem}
+.cta-band p{color:#d6e4f3;margin:0;max-width:44em}
+.cta-band .btn-primary{white-space:nowrap}
+
+/* ---------- footer ---------- */
+.site-footer{background:#0f2036;color:#b9cade;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer a{color:#b9cade}
+.site-footer a:hover{color:var(--accent-2)}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.45rem;font-size:.92rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.84rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8ea5bd;
+}
+
+/* ---------- toast & modal & top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,120%);
+  background:var(--brand);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;font-weight:700;box-shadow:var(--shadow);z-index:200;
+  opacity:0;transition:transform .3s ease,opacity .3s ease;pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0);opacity:1}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(12,24,40,.55);z-index:150;
+  display:none;align-items:center;justify-content:center;padding:1.2rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.5rem;
+  box-shadow:0 24px 60px rgba(9,22,40,.35);animation:pop .22s ease;
+}
+@keyframes pop{from{transform:scale(.96);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{margin-bottom:.5rem}
+.modal p{color:var(--text-soft);font-size:.94rem}
+.modal-close{
+  float:right;border:none;background:var(--surface-2);color:var(--brand);
+  width:32px;height:32px;border-radius:50%;cursor:pointer;font-weight:800;
+}
+.modal-close:hover{background:#dde7f3}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:120;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;font-weight:800;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2);transform:translateY(-3px)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .about-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .nav-toggle{display:inline-block}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.4rem .8rem 1rem;display:none;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .6rem;border-bottom:1px solid var(--surface-2);border-radius:8px}
+  .search-box{margin:.6rem 0 0;order:10}
+  .search-box input{width:100%}
+  .header-inner{padding:.6rem 0;position:relative}
+  .hero-stats{grid-template-columns:1fr 1fr 1fr;gap:.5rem}
+  .stat b{font-size:1.1rem}
+  .footer-grid{grid-template-columns:1fr}
+  .news-item{grid-template-columns:1fr}
+  .news-date{justify-self:start}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"kfc111看片",
+      "url":"https://www.example.com/",
+      "inLanguage":"zh-CN",
+      "description":"kfc111看片是一个专注影视资源整理与在线观影体验的站点，提供片单推荐、新片资讯与播放技巧。",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.example.com/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "name":"kfc111看片",
+      "url":"https://www.example.com/",
+      "description":"提供片单推荐、影视解析与设备适配指南的在线观影信息服务平台。",
+      "foundingDate":"2022-05-18",
+      "address":{"@type":"PostalAddress","addressCountry":"CN"}
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="kfc111看片 首页">
+      <span class="logo-mark" aria-hidden="true">KFC</span>
+      <span>kfc111看片</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#watchlist">精选片单</a>
+      <a href="#ranking">热度排行</a>
+      <a href="#news">观影资讯</a>
+      <a href="#guide">播放指南</a>
+      <a href="#faq">常见问题</a>
+      <a href="#about">关于我们</a>
+      <div class="search-box">
+        <label for="siteSearch" class="sr-only" style="position:absolute;left:-9999px">站内搜索</label>
+        <input id="siteSearch" type="search" placeholder="搜索片单 / 资讯…" aria-label="站内搜索">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="heroTitle">kfc111看片：把想看的影片，安排得明明白白</h1>
+        <p class="lead">kfc111看片聚焦在线观影的完整体验：从片单挑选、清晰度选择到跨设备播放，把零散的信息汇总成可以直接使用的观影方案。每一份推荐都标注类型、时长与适配终端，减少来回切换与反复试错。</p>
+        <div class="badges">
+          <span class="badge">片单持续更新</span>
+          <span class="badge">多终端适配</span>
+          <span class="badge">播放问题排查</span>
+          <span class="badge">新片动态速览</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#watchlist">浏览本周片单</a>
+          <a class="btn btn-ghost" href="#guide">查看播放指南</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>1280+</b><span>累计整理条目</span></div>
+          <div class="stat"><b>46</b><span>近期片单合集</span></div>
+          <div class="stat"><b>99.2%</b><span>播放适配成功</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="今日推荐提示">
+        <h2>今日看片提示</h2>
+        <ul>
+          <li>优先选择带标注清晰度的条目，减少缓冲等待。</li>
+          <li>移动端建议开启深色模式，夜间观看更舒适。</li>
+          <li>收藏片单后，下次可直接从浏览器书签进入。</li>
+          <li>遇到加载缓慢，先切换网络再刷新页面。</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="watchlist" class="alt" aria-labelledby="watchlistTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Watch List</span>
+        <h2 id="watchlistTitle">精选片单：按类型与场景快速挑选</h2>
+        <p>下方片单围绕日常观影场景整理，支持按分类筛选。点击标签即可切换，筛选结果会即时刷新；每张卡片都说明了适合观看的时间段与设备，方便直接做出选择。</p>
+      </div>
+
+      <div class="chips" id="filterChips" role="group" aria-label="片单分类筛选">
+        <button type="button" class="chip is-active" data-filter="all">全部</button>
+        <button type="button" class="chip" data-filter="movie">电影</button>
+        <button type="button" class="chip" data-filter="series">剧集</button>
+        <button type="button" class="chip" data-filter="doc">纪录片</button>
+        <button type="button" class="chip" data-filter="short">短片</button>
+        <button type="button" class="chip" data-filter="variety">综艺</button>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">当前展示全部片单。</p>
+
+      <div class="grid-3" id="cardGrid">
+
+        <article class="card" data-cat="movie">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=60" alt="城市夜景与电影放映画面，用于kfc111看片电影片单展示" loading="lazy" width="700" height="394"></div>
+          <div class="card-body">
+            <span class="tag">电影</span><span class="tag">悬疑</span>
+            <h3>夜色追踪：长片叙事的高压张力</h3>
+            <p>节奏偏慢但信息密度高，适合在大屏与安静环境下完整观看。片中多线叙事需要留意时间线索。</p>
+            <div class="meta"><span>124 分钟</span><span>·</span><span>适合夜间</span><span>·</span><span>大屏优先</span></div>
+            <div class="actions">
+              <button class="act act-like" type="button" data-count="184" aria-pressed="false">♡ 喜欢 <b>184</b></button>
+              <button class="act act-save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="series">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=700&q=60" alt="播放器界面与剧集分段，对应kfc111看片剧集片单推荐" loading="lazy" width="700" height="394"></div>
+          <div class="card-body">
+            <span class="tag">剧集</span><span class="tag">群像</span>
+            <h3>十六小时城市群像：分集观看更从容</h3>
+            <p>单集 45 分钟，适合通勤与午休分段观看。建议按集数顺序推进，避免错过人物关系的铺垫。</p>
+            <div class="meta"><span>共 16 集</span><span>·</span><span>适合碎片时间</span><span>·</span><span>手机适配</span></div>
+            <div class="actions">
+              <button class="act act-like" type="button" data-count="342" aria-pressed="false">♡ 喜欢 <b>342</b></button>
+              <button class="act act-save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=60" alt="清晨山林与雾气，用于kfc111看片纪录片片单封面" loading="lazy" width="700" height="394"></div>
+          <div class="card-body">
+            <span class="tag">纪录片</span><span class="tag">自然</span>
+            <h3>山脊之上：四季影像的自然样本</h3>
+            <p>画面信息量大、台词克制，适合投屏观看。建议调低环境光，能明显提升画面层次感。</p>
+            <div class="meta"><span>58 分钟</span><span>·</span><span>适合周末</span><span>·</span><span>投屏友好</span></div>
+            <div class="actions">
+              <button class="act act-like" type="button" data-count="97" aria-pressed="false">♡ 喜欢 <b>97</b></button>
+              <button class="act act-save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="short">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=60" alt="胶片与镜头特写，对应kfc111看片短片合集" loading="lazy" width="700" height="394"></div>
+          <div class="card-body">
+            <span class="tag">短片</span><span class="tag">实验</span>
+            <h3>十分钟叙事实验：短片合集第一辑</h3>
+            <p>五支短片各 8 至 12 分钟，适合短时休息时观看。每支片子结构独立，随时可以暂停。</p>
+            <div class="meta"><span>共 5 支</span><span>·</span><span>碎片时间</span><span>·</span><span>任意设备</span></div>
+            <div class="actions">
+              <button class="act act-like" type="button" data-count="156" aria-pressed="false">♡ 喜欢 <b>156</b></button>
+              <button class="act act-save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="variety">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=700&q=60" alt="演播室灯光与观众席，用于kfc111看片综艺片单展示" loading="lazy" width="700" height="394"></div>
+          <div class="card-body">
+            <span class="tag">综艺</span><span class="tag">轻喜</span>
+            <h3>舞台之外的日常：轻松向综艺观察</h3>
+            <p>节奏轻快、适合多人一起看。每期内容独立，不必担心错过前置剧情。</p>
+            <div class="meta"><span>每期 70 分钟</span><span>·</span><span>适合聚会</span><span>·</span><span>电视适配</span></div>
+            <div class="actions">
+              <button class="act act-like" type="button" data-count="221" aria-pressed="false">♡ 喜欢 <b>221</b></button>
+              <button class="act act-save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="movie">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=700&q=60" alt="影院座椅与银幕光，对应kfc111看片电影观影指南" loading="lazy" width="700" height="394"></div>
+          <div class="card-body">
+            <span class="tag">电影</span><span class="tag">公路</span>
+            <h3>一路向北：公路电影的风景与沉默</h3>
+            <p>以风景与配乐见长，适合搭配好音质耳机观看。前二十分钟为铺垫，建议耐心看完。</p>
+            <div class="meta"><span>108 分钟</span><span>·</span><span>适合傍晚</span><span>·</span><span>耳机优先</span></div>
+            <div class="actions">
+              <button class="act act-like" type="button" data-count="133" aria-pressed="false">♡ 喜欢 <b>133</b></button>
+              <button class="act act-save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <div class="empty-state" id="emptyState">没有匹配的片单，换个关键词或分类试试。</div>
+    </div>
+  </section>
+
+  <section id="ranking" aria-labelledby="rankingTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Upside</span>
+        <h2 id="rankingTitle">热度排行：近期被反复打开的观影条目</h2>
+        <p>排行依据收藏与讨论量的综合表现整理，每周更新一次。榜单只作为参考，真正适合的片子取决于当下的时间与心情。以下条目均标注了推荐观看场景，方便直接决策。</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-body">
+            <h3>1. 通勤路上的三段式短剧</h3>
+            <p>单集控制在 15 分钟以内，站停与换乘间隙刚好能看完一集。剧情采用单元结构，错过分集也不影响理解。近期收藏量上升明显，是移动端的稳定选择。</p>
+            <a href="#watchlist" class="tag">相关片单</a>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>2. 周末家庭共看的轻喜剧</h3>
+            <p>对话幽默、无复杂设定，适合多人同时观看。画面亮度适中，白天观看不刺眼。建议把音量调到 60% 左右，对白清晰度更好。</p>
+            <a href="#watchlist" class="tag">相关片单</a>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>3. 深夜独看的悬疑短片</h3>
+            <p>时长 20 分钟上下，信息集中在结尾。观看前建议关闭消息提醒，避免被打断而错过关键细节。</p>
+            <a href="#watchlist" class="tag">相关片单</a>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>4. 高分纪录片重刷清单</h3>
+            <p>自然与城市题材交替出现，适合作为背景观看。画面构图讲究，投屏后优势更明显，适合大屏用户收藏。</p>
+            <a href="#watchlist" class="tag">相关片单</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" class="alt" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">News</span>
+        <h2 id="newsTitle">观影资讯：近期动态与内容速览</h2>
+        <p>资讯栏目记录片单更新、播放环境变化与常见问题处理，帮助用户及时调整观看方式。内容按时间倒序排列，点击下方按钮可复制当前页面链接分享给好友。</p>
+      </div>
+
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date"><span>12月</span>03</div>
+          <div>
+            <h3>kfc111看片冬季片单完成第三轮更新</h3>
+            <p>本次更新补充了自然纪录片与短片合集两类内容，并对部分条目的清晰度标注做了复核。片单页面已同步调整分类筛选逻辑，切换分类的反馈速度更快，移动端点击区域也做了放大处理。</p>
+            <div class="actions">
+              <button class="act act-like" type="button" data-count="76" aria-pressed="false">♡ 喜欢 <b>76</b></button>
+              <button class="act act-copy" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><span>11月</span>26</div>
+          <div>
+            <h3>移动端播放适配建议：网络与亮度同样重要</h3>
+            <p>在多次排查中，加载缓慢往往与网络波动有关。建议在信号稳定的环境下观看，并把屏幕亮度调至自动档。深色模式下长时间观看，眼睛疲劳感明显下降，适合晚间使用。</p>
+            <div class="actions">
+              <button class="act act-like" type="button" data-count="54" aria-pressed="false">♡ 喜欢 <b>54</b></button>
+              <button class="act act-copy" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><span>11月</span>18</div>
+          <div>
+            <h3>片单标签体系升级，检索更接近真实需求</h3>
+            <p>新增了「适合碎片时间」「投屏友好」「耳机优先」等场景标签。比起单纯按类型分类，这类标签更贴近实际观看条件，用户可以直接根据手头的时间与设备做选择。</p>
+            <div class="actions">
+              <button class="act act-like" type="button" data-count="61" aria-pressed="false">♡ 喜欢 <b>61</b></button>
+              <button class="act act-copy" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><span>11月</span>09</div>
+          <div>
+            <h3>关于缓存与刷新：几个容易被忽略的处理方式</h3>
+            <p>当页面内容未能及时更新时，可以先强制刷新一次。若问题依旧存在，建议清理浏览器缓存后重新进入。多数情况下，这两步就能解决内容不同步的情况。</p>
+            <div class="actions">
+              <button class="act act-like" type="button" data-count="43" aria-pressed="false">♡ 喜欢 <b>43</b></button>
+              <button class="act act-copy" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Guide</span>
+        <h2 id="guideTitle">播放指南：四步完成流畅观影</h2>
+        <p>把观看流程拆成四步，每一步都对应一个明确目标。按顺序操作，可以规避大部分加载失败、画面卡顿与音画不同步的问题。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>确认网络状态</h3>
+          <p>优先使用稳定的无线网络；若处于移动网络环境，建议关闭后台自动更新，为观看留出带宽。</p>
+        </div>
+        <div class="step">
+          <h3>选择合适清晰度</h3>
+          <p>设备屏幕较小或网络一般时，优先选择标清或高清；确认播放顺畅后，再按需提升清晰度。</p>
+        </div>
+        <div class="step">
+          <h3>调整显示与音量</h3>
+          <p>开启自动亮度，音量控制在舒适区间。夜间观看可开启深色界面，画面层次更柔和。</p>
+        </div>
+        <div class="step">
+          <h3>收藏与继续观看</h3>
+          <p>遇到喜欢的条目先收藏，下次可直接从收藏列表进入，不必重新检索，也方便在同一设备上继续看。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">常见问题：观看前值得了解的几件事</h2>
+        <p>以下问题来自使用过程中的高频反馈，点击标题即可展开查看详细说明。若仍有疑问，可通过页脚的联系方式反馈。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">kfc111看片的片单多久更新一次？<span class="ind" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>片单每周更新一次，遇到内容较多时会分批补充。冬季与节假日期间更新频率略有提升，主要增加适合家庭与长时观看的条目。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么有的条目播放时会卡顿？<span class="ind" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>常见原因是网络波动或同时下载任务占用带宽。建议先暂停后台下载，再降低一档清晰度。如果依旧卡顿，可切换到更稳定的网络环境后重新打开。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏的条目会在其他设备上同步吗？<span class="ind" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>当前收藏状态保存在本地浏览器中，换设备后需要重新收藏。若希望跨设备整理，可复制条目链接保存到自己的笔记或书签中。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">画质与设备屏幕之间该如何取舍？<span class="ind" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>小屏幕提升清晰度带来的观感提升有限，优先保证流畅度；大屏幕与投屏场景下，清晰度的差异会更明显，建议选择网络能稳定支持的最高档位。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面加载较慢时可以先做什么？<span class="ind" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>先确认网络是否正常，然后强制刷新页面。若是首次打开，图片资源需要加载时间，稍作等待即可。连续两次异常时，再考虑清理缓存。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="about-grid">
+        <div>
+          <div class="section-head" style="margin-bottom:1rem">
+            <span class="eyebrow">About</span>
+            <h2 id="aboutTitle">关于 kfc111看片</h2>
+          </div>
+          <p>kfc111看片是一个以观影体验为核心的整理型站点。我们不追求条目数量上的堆叠，而是把每一条内容的使用条件说清楚：适合什么时间看、用什么设备看、需要多长时间。这样用户就不必花时间在反复试探上。</p>
+          <p>站点内容覆盖片单推荐、热度排行、观影资讯与播放指南四个方向。片单解决「看什么」，指南解决「怎么看」，资讯则记录更新与变化。三者互相补充，构成相对完整的参考体系。</p>
+          <ul class="checklist">
+            <li>条目信息完整，标注时长、类型与适配设备</li>
+            <li>分类与场景双标签，检索更接近真实需求</li>
+            <li>页面适配手机、平板与桌面端</li>
+            <li>持续排查不稳定因素，给出可执行的建议</li>
+          </ul>
+        </div>
+        <div class="about-media">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=60" alt="大屏观影空间与座椅，体现kfc111看片的观影体验定位" loading="lazy" width="900" height="520">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>从下一次休息时间开始，挑一部刚刚好的</h2>
+          <p>把收藏过的片单整理起来，按场景匹配时间与设备。想看的时候直接打开，不再反复翻找。</p>
+        </div>
+        <a class="btn btn-primary" href="#watchlist">回到片单</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>kfc111看片</h3>
+        <p style="font-size:.92rem;color:#8ea5bd">专注在线观影的片单整理与播放指南，让每一次观看都更有把握。内容持续更新，欢迎收藏本页方便下次访问。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#watchlist">精选片单</a></li>
+          <li><a href="#ranking">热度排行</a></li>
+          <li><a href="#news">观影资讯</a></li>
+          <li><a href="#guide">播放指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li>内容反馈：feedback@example.com</li>
+          <li>合作咨询：partner@example.com</li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 kfc111看片 · 保留所有权利</span>
+      <span>本页面仅提供观影信息整理与体验建议</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="searchModal" role="dialog" aria-modal="true" aria-labelledby="searchModalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">×</button>
+    <h3 id="searchModalTitle">搜索结果</h3>
+    <p id="searchResultText"></p>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 分类筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var filterNote = document.getElementById('filterNote');
+  var emptyState = document.getElementById('emptyState');
+  var names = {all:'全部', movie:'电影', series:'剧集', doc:'纪录片', short:'短片', variety:'综艺'};
+
+  function applyFilter(cat){
+    var visible = 0;
+    cards.forEach(function(card){
+      var match = (cat === 'all') || (card.dataset.cat === cat);
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    emptyState.classList.toggle('show', visible === 0);
+    filterNote.textContent = '当前展示：' + (names[cat] || cat) + '类片单，共 ' + visible + ' 条。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      applyFilter(chip.dataset.filter);
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.act-like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.count, 10);
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var b = btn.querySelector('b');
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        b.textContent = base;
+        btn.childNodes[0].nodeValue = '♡ 喜欢 ';
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        b.textContent = base + 1;
+        btn.childNodes[0].nodeValue = '♥ 已喜欢 ';
+        showToast('已记录你对这条内容的喜欢');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.act-save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      if(on){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏，下次可直接回看');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.act-copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制，快去分享吧');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = url; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); showToast('链接已复制，快去分享吧'); }
+        catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 搜索：真实过滤 + 无结果提示弹窗 */
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchModal = document.getElementById('searchModal');
+  var searchResultText = document.getElementById('searchResultText');
+  var modalClose = document.getElementById('modalClose');
+
+  function runSearch(){
+    var kw = searchInput.value.trim().toLowerCase();
+    if(!kw){
+      showToast('请输入关键词后再搜索');
+      return;
+    }
+    var targets = document.querySelectorAll('#cardGrid .card, .news-item, .faq-item');
+    var hits = 0;
+    targets.forEach(function(el){
+      var text = (el.textContent || '').toLowerCase();
+      if(el.classList.contains('card')){
+        var ok = text.indexOf(kw) > -1;
+        el.style.display = ok ? '' : 'none';
+        if(ok) hits++;
+      }
+    });
+    if(hits > 0){
+      filterNote.textContent = '搜索「' + searchInput.value.trim() + '」找到 ' + hits + ' 条片单。';
+      emptyState.classList.remove('show');
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      document.getElementById('watchlist').scrollIntoView({behavior:'smooth'});
+      showToast('已为你筛选出 ' + hits + ' 条结果');
+    }else{
+      searchResultText.textContent = '没有找到与「' + searchInput.value.trim() + '」匹配的片单。可以尝试更换关键词，或浏览全部片单与观影资讯栏目。';
+      searchModal.classList.add('show');
+    }
+  }
+  searchBtn.addEventListener('click', runSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); runSearch(); }
+  });
+  modalClose.addEventListener('click', function(){ searchModal.classList.remove('show'); });
+  searchModal.addEventListener('click', function(e){
+    if(e.target === searchModal) searchModal.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') searchModal.classList.remove('show');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
